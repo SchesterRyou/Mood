@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4eee5"><title>How Are You Today? — For Mita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#"><b>m.</b> a little space for Mita</a>
+<button class="music-toggle" id="musicToggle" type="button" aria-label="Putar musik" aria-pressed="false">
+  <span class="music-icon" aria-hidden="true">♫</span>
+  <span id="musicLabel">Play music</span>
+</button>
+</header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">A SMALL CHECK-IN, JUST FOR YOU</p><h1>How are you<br><em>feeling today,</em> Mita?</h1>
+<p class="intro">Apa pun yang sedang kamu rasakan, semuanya boleh ada di sini. Pilih suasana hatimu dan temukan sedikit pesan hangat untuk hari ini.</p>
+<a class="link" href="#moods">Check in with yourself ↓</a></div>
+<div class="art"><div class="sun"></div><div class="steam"></div><div class="cup"><span>♡</span></div><div class="saucer"></div><i>✿</i><small>slow down, sweet soul</small></div>
+</section>
+<section class="moods" id="moods"><div class="section-head"><div><p class="eyebrow">YOUR FEELINGS MATTER</p><h2>What's your mood?</h2></div><p>Tidak perlu buru-buru.<br>Pilih yang paling terasa dekat.</p></div>
+<div class="grid">
+<button data-mood="happy"><span>☀️</span><b>Happy</b><small>Hari ini terasa menyenangkan</small><label>Pilih mood ↗</label></button>
+<button data-mood="sad"><span>🌧️</span><b>A Little Sad</b><small>Ada yang mengganjal di hati</small><label>Pilih mood ↗</label></button>
+<button data-mood="tired"><span>☕</span><b>Tired</b><small>Butuh jeda dan istirahat</small><label>Pilih mood ↗</label></button>
+<button data-mood="loved"><span>🤎</span><b>Need Love</b><small>Ingin sedikit perhatian</small><label>Pilih mood ↗</label></button>
+<button data-mood="anxious"><span>🍂</span><b>Overthinking</b><small>Pikiran sedang ramai</small><label>Pilih mood ↗</label></button>
+<button data-mood="excited"><span>🌷</span><b>Excited</b><small>Ada sesuatu yang ditunggu</small><label>Pilih mood ↗</label></button>
+</div></section>
+
+<section class="album" id="album">
+  <div class="album-heading">
+    <div>
+      <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+      <h2>Our Little Album</h2>
+      <p class="album-intro">Kumpulan momen indah yang ingin selalu diingat. ♡</p>
+    </div>
+    <label class="add-photo" for="photoUpload">＋ Add photos</label>
+    <input id="photoUpload" type="file" accept="image/*" multiple hidden>
+  </div>
+  <div class="photo-grid" id="photoGrid">
+    <div class="album-empty" id="albumEmpty">
+      <span>♡</span>
+      <p>Your memories will live here.</p>
+      <small>Klik “Add photos” untuk memilih foto dari perangkatmu.</small>
+    </div>
+  </div>
+  <p class="album-note">A little collection of moments to keep. ♡</p>
+</section>
+
+<section class="quote"><div>“</div><h2>You don't have to bloom<br>every single day.</h2><p>Rest is part of growing, too.</p><span>✿</span></section>
+</main><footer>made with care <b>♡</b> for Mita</footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="backdrop" data-close="1"></div><article class="message" role="dialog" aria-modal="true">
+<button class="x" id="x" aria-label="Tutup">×</button><span id="emoji">🤎</span><p class="eyebrow">A NOTE FOR YOUR HEART</p><h2 id="title">Dear Mita</h2><p id="text"></p><small>sending you a little warmth ♡</small><button class="done" id="done">Thank you ♡</button>
+</article></div>
+<audio id="backgroundMusic" src="music.mp3" loop preload="none"></audio>
+
+<div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup foto">×</button>
+  <button class="lightbox-nav prev" id="photoPrev" aria-label="Foto sebelumnya">‹</button>
+  <img id="lightboxImage" alt="Foto album">
+  <button class="lightbox-nav next" id="photoNext" aria-label="Foto berikutnya">›</button>
+</div>
+
+<script src="script.js"></script></body></html>
